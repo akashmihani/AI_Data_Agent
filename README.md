@@ -19,6 +19,7 @@ A sophisticated multi-agent system for intelligent data processing and analysis 
 
 ---
 
+<a id="overview"></a>
 ## 🎯 Overview
 
 **Agentic AI Data Agent** is an intelligent system that processes natural language queries and routes them to specialized agents for execution. The main agent acts as an intelligent router that understands user intent and delegates tasks to either the **SQL Analyst Agent** (for database queries) or the **ETL Analyst Agent** (for data extraction and transformation operations).
@@ -32,6 +33,7 @@ This project showcases modern AI engineering practices including:
 
 ---
 
+<a id="architecture"></a>
 ## 🏗️ Architecture
 
 The system follows a hierarchical agent architecture:
@@ -67,7 +69,7 @@ The system follows a hierarchical agent architecture:
 5. **Output** → Returns structured result to user
 
 ---
-
+<a id="features"></a>
 ## ✨ Features
 
 ### Core Capabilities
@@ -99,7 +101,7 @@ The system follows a hierarchical agent architecture:
   - Structured output validation using Pydantic
 
 ---
-
+<a id="prerequisites"></a>
 ## 📦 Prerequisites
 
 - Python 3.12+
@@ -108,7 +110,7 @@ The system follows a hierarchical agent architecture:
 - Virtual environment (recommended)
 
 ---
-
+<a id="installation"></a>
 ## 🚀 Installation
 
 ### 1. Clone and Setup Project
@@ -165,7 +167,7 @@ LLM_MODEL_HIGH=claude-3-opus
 ```
 
 ---
-
+<a id="project-structure"></a>
 ## 📁 Project Structure
 
 ```
@@ -202,7 +204,7 @@ Data_Agent/
 ```
 
 ---
-
+<a id="configuration"></a>
 ## ⚙️ Configuration
 
 ### LLM Selection (`utils/llm_pick.py`)
@@ -236,7 +238,7 @@ schema_info = db.schema_details("public")
 ```
 
 ---
-
+<a id="usage"></a>
 ## 💻 Usage
 
 ### Running the Data Agent
@@ -301,7 +303,7 @@ python agents/etl_analyst.py
 ```
 
 ---
-
+<a id="agent-descriptions"></a>
 ## 🤖 Agent Descriptions
 
 ### 1. **Data Agent (Main Router)**
@@ -373,7 +375,7 @@ python agents/etl_analyst.py
 - Parquet
 
 ---
-
+<a id="data-models"></a>
 ## 📊 Data Models
 
 ### AgentSchema (SQL Agent State)
@@ -411,7 +413,7 @@ class DataAgentSchema(BaseModel):
 ```
 
 ---
-
+<a id="examples"></a>
 ## 📚 Examples
 
 ### Example 1: Database Query
@@ -551,7 +553,7 @@ Modify `utils/llm_pick.py` to adjust:
 - **Memory Usage**: Large dataset transformations may require optimization
 
 ---
-
+<a id="contributing"></a>
 ## 🤝 Contributing
 
 Contributions are welcome! Please ensure:
